@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+
+
+
+    tools:context=".MainActivity">
+
+
+    <!--    </com.google.android.material.appbar.AppBarLayout>-->
+
+
+
+    <!-- CardView untuk pencarian -->
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="wrap_content"
+        android:layout_height="100dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.507"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.19999999">
+
+
+        <LinearLayout
+            android:layout_width="291dp"
+            android:layout_height="73dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="46dp"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toTopOf="@+id/searchCardView"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.36"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.35000002">
+
+            <TextView
+                android:id="@+id/welcomeTextView"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_gravity="start"
+                android:gravity="center|start"
+                android:text="Hallo"
+                android:textColor="#111111"
+                android:textSize="25dp"
+                android:textStyle="bold" />
+
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="52dp"
+                android:layout_gravity="start"
+                android:layout_marginTop="-15dp"
+                android:gravity="center|start"
+                android:text="Kesehatanmu adalah misi kami!"
+                android:textColor="#EBAB44"
+                android:textSize="17dp"
+                android:textStyle="normal">
+
+            </TextView>
+
+
+        </LinearLayout>
+
+
+
+        <ImageButton
+            android:id="@+id/imageButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:layout_marginEnd="8dp"
+            android:background="@null"
+            android:contentDescription="Deskripsi gambar tombol"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/account_logo"
+
+            tools:ignore="TouchTargetSizeCheck" />
+
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="29dp"
+        android:layout_marginTop="70dp"
+        android:layout_marginEnd="30dp"
+        android:orientation="vertical"
+        android:padding="3dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout2">
+
+
+        <TextView
+            android:id="@+id/namafitur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:text="Fitur"
+            android:textColor="#2F2F2F"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <!-- Kartu pertama (CardView bawah untuk konten lainnya) -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView"
+                android:layout_width="150dp"
+                android:layout_height="180dp"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="4dp"
+                app:cardBackgroundColor="#EBAB44"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="4dp"
+                app:cardUseCompatPadding="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.108"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/searchCardView">
+
+                <!-- ImageView dalam CardView -->
+                <LinearLayout
+                    android:id="@+id/KalkulatorBMI"
+                    android:layout_width="136dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="5dp">
+
+                    <ImageView
+                        android:id="@+id/imageView3"
+                        android:layout_width="80dp"
+                        android:layout_height="114dp"
+                        android:layout_gravity="center"
+                        app:srcCompat="@drawable/calculator" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:gravity="center"
+                        android:text="Body Check"
+                        android:textColor="#2F2F2F"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Kartu kedua (CardView bawah untuk konten lainnya) -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView2"
+                android:layout_width="150dp"
+                android:layout_height="180dp"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="4dp"
+                app:cardBackgroundColor="#EBAB44"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="4dp"
+                app:cardUseCompatPadding="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.108"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/searchCardView">
+
+                <!-- ImageView dalam CardView -->
+                <LinearLayout
+                    android:id="@+id/ResepMakanan"
+                    android:layout_width="136dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="5dp">
+
+                    <ImageView
+                        android:id="@+id/imageView4"
+                        android:layout_width="80dp"
+                        android:layout_height="114dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerInside"
+                        app:srcCompat="@drawable/cooking" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:gravity="center"
+                        android:text="Healthy Recipes"
+                        android:textColor="#2F2F2F"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Kartu ketiga (CardView bawah untuk konten lainnya) -->
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <!-- Kartu pertama (CardView bawah untuk konten lainnya) -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView5"
+                android:layout_width="150dp"
+                android:layout_height="180dp"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="4dp"
+                app:cardBackgroundColor="#EBAB44"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="4dp"
+                app:cardUseCompatPadding="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.108"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/searchCardView">
+
+                <!-- ImageView dalam CardView -->
+                <LinearLayout
+                    android:id="@+id/programBulking"
+                    android:layout_width="136dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="5dp">
+
+                    <ImageView
+                        android:id="@+id/imageView5"
+                        android:layout_width="80dp"
+                        android:layout_height="114dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="0dp"
+                        app:srcCompat="@drawable/planner" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:gravity="center"
+                        android:text="Life Balance \n 30"
+                        android:textColor="#2F2F2F"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Kartu pertama (CardView bawah untuk konten lainnya) -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView6"
+                android:layout_width="150dp"
+                android:layout_height="180dp"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="4dp"
+                app:cardBackgroundColor="#EBAB44"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="4dp"
+                app:cardUseCompatPadding="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.108"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/searchCardView">
+
+                <!-- ImageView dalam CardView -->
+                <LinearLayout
+                    android:id="@+id/programDivisitKalori"
+                    android:layout_width="136dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="5dp">
+
+                    <ImageView
+                        android:id="@+id/imageView6"
+                        android:layout_width="80dp"
+                        android:layout_height="114dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="0dp"
+                        app:srcCompat="@drawable/chatbot" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:gravity="center"
+                        android:text="Daily Progress"
+                        android:textColor="#2F2F2F"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!--            &lt;!&ndash; Kartu pertama (CardView bawah untuk konten lainnya) &ndash;&gt;-->
+            <!--            <androidx.cardview.widget.CardView-->
+            <!--                android:id="@+id/cardView7"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="160dp"-->
+            <!--                android:layout_marginTop="4dp"-->
+            <!--                app:cardBackgroundColor="#EBAB44"-->
+            <!--                app:cardCornerRadius="10dp"-->
+            <!--                app:cardElevation="4dp"-->
+            <!--                app:cardUseCompatPadding="true"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintHorizontal_bias="0.108"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/searchCardView">-->
+
+            <!--                &lt;!&ndash; ImageView dalam CardView &ndash;&gt;-->
+            <!--                <LinearLayout-->
+            <!--                    android:layout_width="100dp"-->
+            <!--                    android:layout_height="match_parent"-->
+            <!--                    android:orientation="vertical"-->
+            <!--                    android:padding="5dp">-->
+
+            <!--                    <ImageView-->
+            <!--                        android:id="@+id/imageView7"-->
+            <!--                        android:layout_width="100dp"-->
+            <!--                        android:layout_height="100dp"-->
+            <!--                        android:layout_gravity="center"-->
+            <!--                        android:layout_marginTop="0dp"-->
+            <!--                        app:srcCompat="@drawable/abeb" />-->
+
+            <!--                    <TextView-->
+            <!--                        android:layout_width="90dp"-->
+            <!--                        android:layout_height="35dp"-->
+            <!--                        android:gravity="center"-->
+            <!--                        android:text="Rekomendasi Makanan Sehat"-->
+            <!--                        android:textColor="#2F2F2F"-->
+            <!--                        android:textSize="13sp"-->
+            <!--                        android:textStyle="bold" />-->
+
+            <!--                </LinearLayout>-->
+            <!--            </androidx.cardview.widget.CardView>-->
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="324dp"
+        android:layout_height="105dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout2"
+        app:srcCompat="@drawable/main"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
